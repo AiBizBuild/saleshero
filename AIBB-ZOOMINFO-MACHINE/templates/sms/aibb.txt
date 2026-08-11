@@ -1,0 +1,1 @@
+Hi {{first_name}}, this is Jason from AiBizBuild. {{business_name}} scored {{ai_score}}/100 on our AI-visibility check — meaning AI tools like ChatGPT aren't recommending you. Want a free 15-min walkthrough? Reply YES or call us back.

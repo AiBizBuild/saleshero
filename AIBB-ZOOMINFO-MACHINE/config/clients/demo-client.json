@@ -1,0 +1,24 @@
+{
+  "client_id": "demo-client",
+  "sender_name": "Demo Company",
+  "sender_email": "outreach@democompany.com",
+
+  "email_provider": "resend",
+  "email_api_key_env_var_name": "DEMO_RESEND_API_KEY",
+  "email_template_path": "templates/email/demo-client.txt",
+
+  "sms_sender_name": "DemoCo",
+  "sms_from_number": "+19725550200",
+  "sms_provider": "plivo",
+  "sms_api_key_env_var_name": "DEMO_PLIVO_AUTH_TOKEN",
+  "sms_api_base_url": "https://api.plivo.com/v1",
+  "sms_template_path": "templates/sms/demo-client.txt",
+
+  "output_folder_name": "output/demo-client",
+
+  "brand": {
+    "primary_color": "#ff6b35",
+    "secondary_color": "#1a1a2e",
+    "name": "Demo Company"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "aibb-zoominfo-machine",
+  "version": "1.0.0",
+  "description": "White-label ZoomInfo lead pipeline — import, score, qualify, and outreach",
+  "private": true,
+  "scripts": {
+    "pipeline": "node scripts/run-pipeline.js",
+    "import": "node scripts/import-zoominfo.js",
+    "score": "node scripts/score-leads.js",
+    "qualify": "node scripts/qualify-leads.js",
+    "outreach": "node scripts/write-outreach.js",
+    "send-email": "node scripts/send-outreach.js",
+    "send-sms": "node scripts/send-sms.js",
+    "test:aibb": "node scripts/run-pipeline.js --client=aibb test/dallas_test_leads.csv --dry-run",
+    "test:demo": "node scripts/run-pipeline.js --client=demo-client test/dallas_test_leads.csv --dry-run"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

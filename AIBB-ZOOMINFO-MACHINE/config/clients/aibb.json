@@ -1,0 +1,24 @@
+{
+  "client_id": "aibb",
+  "sender_name": "AiBizBuild",
+  "sender_email": "jason@aibizbuild.com",
+
+  "email_provider": "sendgrid",
+  "email_api_key_env_var_name": "AIBB_SENDGRID_API_KEY",
+  "email_template_path": "templates/email/aibb.txt",
+
+  "sms_sender_name": "AiBizBuild",
+  "sms_from_number": "+12145550100",
+  "sms_provider": "telnyx",
+  "sms_api_key_env_var_name": "AIBB_TELNYX_API_KEY",
+  "sms_api_base_url": "https://api.telnyx.com/v2",
+  "sms_template_path": "templates/sms/aibb.txt",
+
+  "output_folder_name": "output/aibb",
+
+  "brand": {
+    "primary_color": "#00d4ff",
+    "secondary_color": "#041a3d",
+    "name": "AiBizBuild"
+  }
+}

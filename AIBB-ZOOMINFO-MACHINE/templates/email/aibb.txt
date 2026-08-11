@@ -1,0 +1,13 @@
+Subject: Quick question about {{business_name}}'s online visibility
+
+Hi {{first_name}},
+
+I came across {{business_name}} and noticed something worth flagging — your business isn't showing up the way it should when people use AI assistants like ChatGPT or Google's AI search to find services like yours in {{city}}.
+
+We specialize in helping local businesses get properly indexed and recommended by AI tools. Based on what we can see publicly, {{business_name}} scored {{ai_score}}/100 on our AI-visibility check — which means there's real room to improve how AI systems surface you to potential customers.
+
+Would you have 15 minutes this week to see exactly what's missing and how to fix it?
+
+To your success,
+AiBizBuild
+jason@aibizbuild.com

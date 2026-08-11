@@ -1,0 +1,1 @@
+Hi {{first_name}}, this is Demo Company reaching out. {{business_name}} has an AI-visibility score of {{ai_score}}/100 — you may be missing leads from AI search. Free 15-min call? Reply YES.

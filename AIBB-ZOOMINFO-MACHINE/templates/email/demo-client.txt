@@ -1,0 +1,13 @@
+Subject: A note about {{business_name}}'s digital presence
+
+Hi {{first_name}},
+
+I wanted to reach out because I noticed {{business_name}} may not be getting the visibility it deserves in today's AI-powered search landscape.
+
+Our team helps businesses like yours get found when potential customers use AI tools to search for services in {{city}}. Your current AI-visibility score is {{ai_score}}/100 — we typically see significant improvement within 30 days of working together.
+
+Interested in a quick 15-minute call to walk through what we found?
+
+Best,
+Demo Company
+outreach@democompany.com
